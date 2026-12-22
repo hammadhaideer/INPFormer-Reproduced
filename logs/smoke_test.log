@@ -1,0 +1,16 @@
+  state_dict = torch.load(ckpt_pth, map_location='cpu')
+  model.load_state_dict(torch.load(ckpt, map_location="cpu"), strict=True)
+wrote 10 scores and maps to /tmp/tmpkleddn52/o1
+  state_dict = torch.load(ckpt_pth, map_location='cpu')
+  model.load_state_dict(torch.load(ckpt, map_location="cpu"), strict=True)
+wrote 10 scores and maps to /tmp/tmpkleddn52/o2
+$ python eval_protocol.py --ref_dir /tmp/tmpkleddn52/ref --query_dir /tmp/tmpkleddn52/query --out_dir /tmp/tmpkleddn52/o1 --category bottle --shots 2 --seed 0 --device cuda:3 --img_size 448
+PASS scores.csv has 10 rows (expected 10)
+PASS all scores finite
+PASS one map per query
+PASS map float16 and finite, shape (448, 448)
+PASS run_info.json complete
+PASS mean anomalous score 0.4481 > mean normal score 0.1700
+$ python eval_protocol.py --ref_dir /tmp/tmpkleddn52/ref --query_dir /tmp/tmpkleddn52/query --out_dir /tmp/tmpkleddn52/o2 --category bottle --shots 2 --seed 0 --device cuda:3 --img_size 448
+PASS determinism: identical scores for the same seed run twice
+SMOKE TEST PASSED
