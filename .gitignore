@@ -1,0 +1,7 @@
+__pycache__/
+*.pth
+*.pt
+*.part
+/data/
+/backbones/
+*.out
