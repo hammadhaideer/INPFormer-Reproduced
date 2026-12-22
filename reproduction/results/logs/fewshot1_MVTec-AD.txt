@@ -1,0 +1,46 @@
+[('<MVTec-AD>/carpet/train/good/068.png', 0)]
+[('<MVTec-AD>/grid/train/good/032.png', 1)]
+[('<MVTec-AD>/leather/train/good/065.png', 2)]
+[('<MVTec-AD>/tile/train/good/030.png', 3)]
+[('<MVTec-AD>/wood/train/good/126.png', 4)]
+[('<MVTec-AD>/bottle/train/good/194.png', 5)]
+[('<MVTec-AD>/cable/train/good/115.png', 6)]
+[('<MVTec-AD>/capsule/train/good/120.png', 7)]
+[('<MVTec-AD>/hazelnut/train/good/333.png', 8)]
+[('<MVTec-AD>/metal_nut/train/good/097.png', 9)]
+[('<MVTec-AD>/pill/train/good/107.png', 10)]
+[('<MVTec-AD>/screw/train/good/048.png', 11)]
+[('<MVTec-AD>/toothbrush/train/good/031.png', 12)]
+[('<MVTec-AD>/transistor/train/good/007.png', 13)]
+[('<MVTec-AD>/zipper/train/good/228.png', 14)]
+
+carpet: I-Auroc:0.9988, I-AP:0.9996, I-F1:0.9944, P-AUROC:0.9941, P-AP:0.7250, P-F1:0.7139, P-AUPRO:0.9821
+
+grid: I-Auroc:0.9967, I-AP:0.9988, I-F1:0.9912, P-AUROC:0.9898, P-AP:0.4629, P-F1:0.5014, P-AUPRO:0.9563
+
+leather: I-Auroc:1.0000, I-AP:1.0000, I-F1:1.0000, P-AUROC:0.9938, P-AP:0.5080, P-F1:0.5353, P-AUPRO:0.9846
+
+tile: I-Auroc:0.9993, I-AP:0.9997, I-F1:0.9940, P-AUROC:0.9765, P-AP:0.6861, P-F1:0.7576, P-AUPRO:0.8989
+
+wood: I-Auroc:0.9974, I-AP:0.9992, I-F1:0.9836, P-AUROC:0.9606, P-AP:0.6891, P-F1:0.6618, P-AUPRO:0.9210
+
+bottle: I-Auroc:0.9952, I-AP:0.9985, I-F1:0.9921, P-AUROC:0.9891, P-AP:0.8676, P-F1:0.8106, P-AUPRO:0.9695
+
+cable: I-Auroc:0.9473, I-AP:0.9747, I-F1:0.9189, P-AUROC:0.9563, P-AP:0.6693, P-F1:0.6669, P-AUPRO:0.8970
+
+capsule: I-Auroc:0.9370, I-AP:0.9861, I-F1:0.9498, P-AUROC:0.9727, P-AP:0.4702, P-F1:0.4807, P-AUPRO:0.9440
+
+hazelnut: I-Auroc:0.9996, I-AP:0.9998, I-F1:0.9929, P-AUROC:0.9921, P-AP:0.7581, P-F1:0.7318, P-AUPRO:0.9696
+
+metal_nut: I-Auroc:1.0000, I-AP:1.0000, I-F1:1.0000, P-AUROC:0.9477, P-AP:0.7142, P-F1:0.7265, P-AUPRO:0.9278
+
+pill: I-Auroc:0.9716, I-AP:0.9948, I-F1:0.9682, P-AUROC:0.9668, P-AP:0.6627, P-F1:0.6473, P-AUPRO:0.9689
+
+screw: I-Auroc:0.7438, I-AP:0.8854, I-F1:0.8821, P-AUROC:0.9862, P-AP:0.4008, P-F1:0.4412, P-AUPRO:0.9400
+
+toothbrush: I-Auroc:0.9722, I-AP:0.9904, I-F1:0.9655, P-AUROC:0.9881, P-AP:0.5452, P-F1:0.6234, P-AUPRO:0.9289
+
+transistor: I-Auroc:0.9408, I-AP:0.9005, I-F1:0.8537, P-AUROC:0.8486, P-AP:0.3786, P-F1:0.4015, P-AUPRO:0.6602
+
+zipper: I-Auroc:0.9877, I-AP:0.9966, I-F1:0.9754, P-AUROC:0.9848, P-AP:0.6518, P-F1:0.6545, P-AUPRO:0.9566
+Mean: I-Auroc:0.9658, I-AP:0.9816, I-F1:0.9641, P-AUROC:0.9698, P-AP:0.6126, P-F1:0.6236, P-AUPRO:0.9270
