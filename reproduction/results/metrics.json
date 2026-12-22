@@ -1,0 +1,801 @@
+{
+ "mvtec": {
+  "1": {
+   "carpet": {
+    "I-AUROC": 99.88,
+    "I-AP": 99.96,
+    "I-F1max": 99.44,
+    "P-AUROC": 99.41,
+    "P-AP": 72.5,
+    "P-F1max": 71.39,
+    "PRO": 98.21
+   },
+   "grid": {
+    "I-AUROC": 99.67,
+    "I-AP": 99.88,
+    "I-F1max": 99.12,
+    "P-AUROC": 98.98,
+    "P-AP": 46.29,
+    "P-F1max": 50.14,
+    "PRO": 95.63
+   },
+   "leather": {
+    "I-AUROC": 100.0,
+    "I-AP": 100.0,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.38,
+    "P-AP": 50.8,
+    "P-F1max": 53.53,
+    "PRO": 98.46
+   },
+   "tile": {
+    "I-AUROC": 99.93,
+    "I-AP": 99.97,
+    "I-F1max": 99.4,
+    "P-AUROC": 97.65,
+    "P-AP": 68.61,
+    "P-F1max": 75.76,
+    "PRO": 89.89
+   },
+   "wood": {
+    "I-AUROC": 99.74,
+    "I-AP": 99.92,
+    "I-F1max": 98.36,
+    "P-AUROC": 96.06,
+    "P-AP": 68.91,
+    "P-F1max": 66.18,
+    "PRO": 92.1
+   },
+   "bottle": {
+    "I-AUROC": 99.52,
+    "I-AP": 99.85,
+    "I-F1max": 99.21,
+    "P-AUROC": 98.91,
+    "P-AP": 86.76,
+    "P-F1max": 81.06,
+    "PRO": 96.95
+   },
+   "cable": {
+    "I-AUROC": 94.73,
+    "I-AP": 97.47,
+    "I-F1max": 91.89,
+    "P-AUROC": 95.63,
+    "P-AP": 66.93,
+    "P-F1max": 66.69,
+    "PRO": 89.7
+   },
+   "capsule": {
+    "I-AUROC": 93.7,
+    "I-AP": 98.61,
+    "I-F1max": 94.98,
+    "P-AUROC": 97.27,
+    "P-AP": 47.02,
+    "P-F1max": 48.07,
+    "PRO": 94.4
+   },
+   "hazelnut": {
+    "I-AUROC": 99.96,
+    "I-AP": 99.98,
+    "I-F1max": 99.29,
+    "P-AUROC": 99.21,
+    "P-AP": 75.81,
+    "P-F1max": 73.18,
+    "PRO": 96.96
+   },
+   "metal_nut": {
+    "I-AUROC": 100.0,
+    "I-AP": 100.0,
+    "I-F1max": 100.0,
+    "P-AUROC": 94.77,
+    "P-AP": 71.42,
+    "P-F1max": 72.65,
+    "PRO": 92.78
+   },
+   "pill": {
+    "I-AUROC": 97.16,
+    "I-AP": 99.48,
+    "I-F1max": 96.82,
+    "P-AUROC": 96.68,
+    "P-AP": 66.27,
+    "P-F1max": 64.73,
+    "PRO": 96.89
+   },
+   "screw": {
+    "I-AUROC": 74.38,
+    "I-AP": 88.54,
+    "I-F1max": 88.21,
+    "P-AUROC": 98.62,
+    "P-AP": 40.08,
+    "P-F1max": 44.12,
+    "PRO": 94.0
+   },
+   "toothbrush": {
+    "I-AUROC": 97.22,
+    "I-AP": 99.04,
+    "I-F1max": 96.55,
+    "P-AUROC": 98.81,
+    "P-AP": 54.52,
+    "P-F1max": 62.34,
+    "PRO": 92.89
+   },
+   "transistor": {
+    "I-AUROC": 94.08,
+    "I-AP": 90.05,
+    "I-F1max": 85.37,
+    "P-AUROC": 84.86,
+    "P-AP": 37.86,
+    "P-F1max": 40.15,
+    "PRO": 66.02
+   },
+   "zipper": {
+    "I-AUROC": 98.77,
+    "I-AP": 99.66,
+    "I-F1max": 97.54,
+    "P-AUROC": 98.48,
+    "P-AP": 65.18,
+    "P-F1max": 65.45,
+    "PRO": 95.66
+   },
+   "Mean": {
+    "I-AUROC": 96.58,
+    "I-AP": 98.16,
+    "I-F1max": 96.41,
+    "P-AUROC": 96.98,
+    "P-AP": 61.26,
+    "P-F1max": 62.36,
+    "PRO": 92.7
+   }
+  },
+  "2": {
+   "carpet": {
+    "I-AUROC": 99.88,
+    "I-AP": 99.96,
+    "I-F1max": 99.44,
+    "P-AUROC": 99.42,
+    "P-AP": 74.32,
+    "P-F1max": 71.32,
+    "PRO": 98.17
+   },
+   "grid": {
+    "I-AUROC": 99.0,
+    "I-AP": 99.69,
+    "I-F1max": 99.12,
+    "P-AUROC": 99.11,
+    "P-AP": 47.72,
+    "P-F1max": 50.31,
+    "PRO": 96.48
+   },
+   "leather": {
+    "I-AUROC": 100.0,
+    "I-AP": 100.0,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.44,
+    "P-AP": 55.3,
+    "P-F1max": 56.34,
+    "PRO": 98.77
+   },
+   "tile": {
+    "I-AUROC": 99.89,
+    "I-AP": 99.96,
+    "I-F1max": 98.82,
+    "P-AUROC": 97.68,
+    "P-AP": 70.96,
+    "P-F1max": 74.97,
+    "PRO": 88.96
+   },
+   "wood": {
+    "I-AUROC": 100.0,
+    "I-AP": 100.0,
+    "I-F1max": 100.0,
+    "P-AUROC": 97.55,
+    "P-AP": 71.09,
+    "P-F1max": 67.48,
+    "PRO": 94.17
+   },
+   "bottle": {
+    "I-AUROC": 100.0,
+    "I-AP": 100.0,
+    "I-F1max": 100.0,
+    "P-AUROC": 98.87,
+    "P-AP": 86.67,
+    "P-F1max": 81.0,
+    "PRO": 96.83
+   },
+   "cable": {
+    "I-AUROC": 92.56,
+    "I-AP": 96.29,
+    "I-F1max": 89.62,
+    "P-AUROC": 94.88,
+    "P-AP": 64.0,
+    "P-F1max": 64.08,
+    "PRO": 88.9
+   },
+   "capsule": {
+    "I-AUROC": 94.22,
+    "I-AP": 98.66,
+    "I-F1max": 95.89,
+    "P-AUROC": 97.6,
+    "P-AP": 49.61,
+    "P-F1max": 50.25,
+    "PRO": 94.63
+   },
+   "hazelnut": {
+    "I-AUROC": 100.0,
+    "I-AP": 100.0,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.12,
+    "P-AP": 71.9,
+    "P-F1max": 72.04,
+    "PRO": 96.17
+   },
+   "metal_nut": {
+    "I-AUROC": 100.0,
+    "I-AP": 100.0,
+    "I-F1max": 100.0,
+    "P-AUROC": 96.82,
+    "P-AP": 78.07,
+    "P-F1max": 81.86,
+    "PRO": 94.5
+   },
+   "pill": {
+    "I-AUROC": 97.44,
+    "I-AP": 99.55,
+    "I-F1max": 96.43,
+    "P-AUROC": 96.17,
+    "P-AP": 66.74,
+    "P-F1max": 65.03,
+    "PRO": 97.05
+   },
+   "screw": {
+    "I-AUROC": 79.67,
+    "I-AP": 91.05,
+    "I-F1max": 88.98,
+    "P-AUROC": 98.86,
+    "P-AP": 43.2,
+    "P-F1max": 46.54,
+    "PRO": 94.83
+   },
+   "toothbrush": {
+    "I-AUROC": 98.89,
+    "I-AP": 99.61,
+    "I-F1max": 98.31,
+    "P-AUROC": 99.08,
+    "P-AP": 55.12,
+    "P-F1max": 65.28,
+    "PRO": 94.76
+   },
+   "transistor": {
+    "I-AUROC": 92.96,
+    "I-AP": 88.67,
+    "I-F1max": 84.44,
+    "P-AUROC": 84.77,
+    "P-AP": 38.34,
+    "P-F1max": 41.54,
+    "PRO": 66.49
+   },
+   "zipper": {
+    "I-AUROC": 99.92,
+    "I-AP": 99.98,
+    "I-F1max": 99.58,
+    "P-AUROC": 98.89,
+    "P-AP": 71.57,
+    "P-F1max": 70.24,
+    "PRO": 96.6
+   },
+   "Mean": {
+    "I-AUROC": 96.96,
+    "I-AP": 98.23,
+    "I-F1max": 96.71,
+    "P-AUROC": 97.22,
+    "P-AP": 62.97,
+    "P-F1max": 63.89,
+    "PRO": 93.15
+   }
+  },
+  "4": {
+   "carpet": {
+    "I-AUROC": 99.88,
+    "I-AP": 99.96,
+    "I-F1max": 99.44,
+    "P-AUROC": 99.36,
+    "P-AP": 70.0,
+    "P-F1max": 70.22,
+    "PRO": 97.94
+   },
+   "grid": {
+    "I-AUROC": 98.58,
+    "I-AP": 99.58,
+    "I-F1max": 98.25,
+    "P-AUROC": 99.04,
+    "P-AP": 45.53,
+    "P-F1max": 49.26,
+    "PRO": 96.2
+   },
+   "leather": {
+    "I-AUROC": 100.0,
+    "I-AP": 100.0,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.32,
+    "P-AP": 48.31,
+    "P-F1max": 50.75,
+    "PRO": 98.03
+   },
+   "tile": {
+    "I-AUROC": 99.93,
+    "I-AP": 99.97,
+    "I-F1max": 99.4,
+    "P-AUROC": 97.57,
+    "P-AP": 72.29,
+    "P-F1max": 73.88,
+    "PRO": 87.81
+   },
+   "wood": {
+    "I-AUROC": 99.91,
+    "I-AP": 99.97,
+    "I-F1max": 99.17,
+    "P-AUROC": 97.53,
+    "P-AP": 74.18,
+    "P-F1max": 68.75,
+    "PRO": 93.72
+   },
+   "bottle": {
+    "I-AUROC": 100.0,
+    "I-AP": 100.0,
+    "I-F1max": 100.0,
+    "P-AUROC": 98.93,
+    "P-AP": 86.82,
+    "P-F1max": 80.67,
+    "PRO": 96.66
+   },
+   "cable": {
+    "I-AUROC": 94.85,
+    "I-AP": 97.35,
+    "I-F1max": 92.49,
+    "P-AUROC": 94.78,
+    "P-AP": 62.07,
+    "P-F1max": 66.59,
+    "PRO": 89.3
+   },
+   "capsule": {
+    "I-AUROC": 94.46,
+    "I-AP": 98.65,
+    "I-F1max": 95.93,
+    "P-AUROC": 97.92,
+    "P-AP": 52.51,
+    "P-F1max": 52.66,
+    "PRO": 95.4
+   },
+   "hazelnut": {
+    "I-AUROC": 100.0,
+    "I-AP": 100.0,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.4,
+    "P-AP": 79.65,
+    "P-F1max": 75.9,
+    "PRO": 96.76
+   },
+   "metal_nut": {
+    "I-AUROC": 100.0,
+    "I-AP": 100.0,
+    "I-F1max": 100.0,
+    "P-AUROC": 96.54,
+    "P-AP": 76.12,
+    "P-F1max": 82.29,
+    "PRO": 94.42
+   },
+   "pill": {
+    "I-AUROC": 98.23,
+    "I-AP": 99.68,
+    "I-F1max": 97.86,
+    "P-AUROC": 97.15,
+    "P-AP": 72.59,
+    "P-F1max": 68.35,
+    "PRO": 97.67
+   },
+   "screw": {
+    "I-AUROC": 87.54,
+    "I-AP": 96.02,
+    "I-F1max": 87.35,
+    "P-AUROC": 99.04,
+    "P-AP": 49.5,
+    "P-F1max": 52.02,
+    "PRO": 95.49
+   },
+   "toothbrush": {
+    "I-AUROC": 100.0,
+    "I-AP": 100.0,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.09,
+    "P-AP": 55.25,
+    "P-F1max": 63.79,
+    "PRO": 96.14
+   },
+   "transistor": {
+    "I-AUROC": 90.62,
+    "I-AP": 88.48,
+    "I-F1max": 85.0,
+    "P-AUROC": 80.62,
+    "P-AP": 30.67,
+    "P-F1max": 34.22,
+    "PRO": 62.32
+   },
+   "zipper": {
+    "I-AUROC": 99.89,
+    "I-AP": 99.97,
+    "I-F1max": 99.58,
+    "P-AUROC": 98.52,
+    "P-AP": 67.19,
+    "P-F1max": 67.38,
+    "PRO": 95.58
+   },
+   "Mean": {
+    "I-AUROC": 97.59,
+    "I-AP": 98.64,
+    "I-F1max": 96.96,
+    "P-AUROC": 96.99,
+    "P-AP": 62.85,
+    "P-F1max": 63.78,
+    "PRO": 92.9
+   }
+  }
+ },
+ "visa": {
+  "1": {
+   "candle": {
+    "I-AUROC": 97.36,
+    "I-AP": 97.47,
+    "I-F1max": 91.94,
+    "P-AUROC": 99.25,
+    "P-AP": 33.85,
+    "P-F1max": 43.9,
+    "PRO": 96.42
+   },
+   "capsules": {
+    "I-AUROC": 94.57,
+    "I-AP": 96.99,
+    "I-F1max": 91.71,
+    "P-AUROC": 97.92,
+    "P-AP": 47.63,
+    "P-F1max": 52.83,
+    "PRO": 94.39
+   },
+   "cashew": {
+    "I-AUROC": 94.26,
+    "I-AP": 97.11,
+    "I-F1max": 91.35,
+    "P-AUROC": 88.79,
+    "P-AP": 41.41,
+    "P-F1max": 46.06,
+    "PRO": 93.95
+   },
+   "chewinggum": {
+    "I-AUROC": 97.66,
+    "I-AP": 98.99,
+    "I-F1max": 95.83,
+    "P-AUROC": 99.01,
+    "P-AP": 67.49,
+    "P-F1max": 69.6,
+    "PRO": 90.45
+   },
+   "fryum": {
+    "I-AUROC": 97.8,
+    "I-AP": 98.94,
+    "I-F1max": 94.95,
+    "P-AUROC": 95.26,
+    "P-AP": 39.88,
+    "P-F1max": 44.86,
+    "PRO": 93.67
+   },
+   "macaroni1": {
+    "I-AUROC": 92.07,
+    "I-AP": 90.97,
+    "I-F1max": 87.2,
+    "P-AUROC": 99.54,
+    "P-AP": 15.09,
+    "P-F1max": 23.82,
+    "PRO": 95.37
+   },
+   "macaroni2": {
+    "I-AUROC": 64.52,
+    "I-AP": 60.67,
+    "I-F1max": 69.85,
+    "P-AUROC": 97.83,
+    "P-AP": 2.21,
+    "P-F1max": 6.11,
+    "PRO": 89.29
+   },
+   "pcb1": {
+    "I-AUROC": 96.08,
+    "I-AP": 95.78,
+    "I-F1max": 91.54,
+    "P-AUROC": 99.04,
+    "P-AP": 72.08,
+    "P-F1max": 68.86,
+    "PRO": 92.9
+   },
+   "pcb2": {
+    "I-AUROC": 94.54,
+    "I-AP": 93.49,
+    "I-F1max": 89.58,
+    "P-AUROC": 95.57,
+    "P-AP": 35.38,
+    "P-F1max": 47.76,
+    "PRO": 85.55
+   },
+   "pcb3": {
+    "I-AUROC": 89.5,
+    "I-AP": 89.97,
+    "I-F1max": 83.74,
+    "P-AUROC": 94.19,
+    "P-AP": 38.83,
+    "P-F1max": 45.38,
+    "PRO": 87.55
+   },
+   "pcb4": {
+    "I-AUROC": 80.88,
+    "I-AP": 87.32,
+    "I-F1max": 80.22,
+    "P-AUROC": 92.88,
+    "P-AP": 21.88,
+    "P-F1max": 29.07,
+    "PRO": 66.25
+   },
+   "pipe_fryum": {
+    "I-AUROC": 97.72,
+    "I-AP": 98.87,
+    "I-F1max": 94.95,
+    "P-AUROC": 98.66,
+    "P-AP": 44.36,
+    "P-F1max": 54.37,
+    "PRO": 97.62
+   },
+   "Mean": {
+    "I-AUROC": 91.41,
+    "I-AP": 92.21,
+    "I-F1max": 88.57,
+    "P-AUROC": 96.49,
+    "P-AP": 38.34,
+    "P-F1max": 44.38,
+    "PRO": 90.28
+   }
+  },
+  "2": {
+   "candle": {
+    "I-AUROC": 97.53,
+    "I-AP": 97.56,
+    "I-F1max": 92.02,
+    "P-AUROC": 99.36,
+    "P-AP": 33.61,
+    "P-F1max": 45.21,
+    "PRO": 96.87
+   },
+   "capsules": {
+    "I-AUROC": 98.4,
+    "I-AP": 99.14,
+    "I-F1max": 95.92,
+    "P-AUROC": 98.76,
+    "P-AP": 53.32,
+    "P-F1max": 57.06,
+    "PRO": 96.69
+   },
+   "cashew": {
+    "I-AUROC": 97.3,
+    "I-AP": 98.73,
+    "I-F1max": 94.36,
+    "P-AUROC": 91.65,
+    "P-AP": 43.32,
+    "P-F1max": 49.08,
+    "PRO": 95.58
+   },
+   "chewinggum": {
+    "I-AUROC": 97.14,
+    "I-AP": 98.8,
+    "I-F1max": 95.38,
+    "P-AUROC": 98.98,
+    "P-AP": 57.52,
+    "P-F1max": 64.52,
+    "PRO": 90.99
+   },
+   "fryum": {
+    "I-AUROC": 98.72,
+    "I-AP": 99.42,
+    "I-F1max": 96.55,
+    "P-AUROC": 95.6,
+    "P-AP": 42.26,
+    "P-F1max": 47.05,
+    "PRO": 93.99
+   },
+   "macaroni1": {
+    "I-AUROC": 94.88,
+    "I-AP": 93.81,
+    "I-F1max": 89.12,
+    "P-AUROC": 99.57,
+    "P-AP": 16.68,
+    "P-F1max": 24.13,
+    "PRO": 96.55
+   },
+   "macaroni2": {
+    "I-AUROC": 78.98,
+    "I-AP": 77.05,
+    "I-F1max": 74.64,
+    "P-AUROC": 98.96,
+    "P-AP": 7.65,
+    "P-F1max": 17.59,
+    "PRO": 93.09
+   },
+   "pcb1": {
+    "I-AUROC": 96.84,
+    "I-AP": 96.06,
+    "I-F1max": 93.0,
+    "P-AUROC": 99.2,
+    "P-AP": 80.79,
+    "P-F1max": 75.6,
+    "PRO": 93.47
+   },
+   "pcb2": {
+    "I-AUROC": 91.44,
+    "I-AP": 91.5,
+    "I-F1max": 86.87,
+    "P-AUROC": 95.81,
+    "P-AP": 36.19,
+    "P-F1max": 47.03,
+    "PRO": 87.11
+   },
+   "pcb3": {
+    "I-AUROC": 91.22,
+    "I-AP": 91.97,
+    "I-F1max": 85.99,
+    "P-AUROC": 94.89,
+    "P-AP": 38.61,
+    "P-F1max": 47.79,
+    "PRO": 89.76
+   },
+   "pcb4": {
+    "I-AUROC": 94.16,
+    "I-AP": 95.42,
+    "I-F1max": 89.8,
+    "P-AUROC": 95.9,
+    "P-AP": 32.42,
+    "P-F1max": 38.96,
+    "PRO": 84.44
+   },
+   "pipe_fryum": {
+    "I-AUROC": 98.18,
+    "I-AP": 99.11,
+    "I-F1max": 95.88,
+    "P-AUROC": 98.47,
+    "P-AP": 41.69,
+    "P-F1max": 52.83,
+    "PRO": 97.44
+   },
+   "Mean": {
+    "I-AUROC": 94.57,
+    "I-AP": 94.88,
+    "I-F1max": 90.79,
+    "P-AUROC": 97.26,
+    "P-AP": 40.34,
+    "P-F1max": 47.24,
+    "PRO": 93.0
+   }
+  },
+  "4": {
+   "candle": {
+    "I-AUROC": 97.5,
+    "I-AP": 97.54,
+    "I-F1max": 92.68,
+    "P-AUROC": 99.34,
+    "P-AP": 30.46,
+    "P-F1max": 42.73,
+    "PRO": 96.57
+   },
+   "capsules": {
+    "I-AUROC": 99.65,
+    "I-AP": 99.79,
+    "I-F1max": 98.0,
+    "P-AUROC": 99.25,
+    "P-AP": 56.62,
+    "P-F1max": 58.09,
+    "PRO": 98.31
+   },
+   "cashew": {
+    "I-AUROC": 98.3,
+    "I-AP": 99.18,
+    "I-F1max": 96.08,
+    "P-AUROC": 92.34,
+    "P-AP": 44.17,
+    "P-F1max": 50.18,
+    "PRO": 95.47
+   },
+   "chewinggum": {
+    "I-AUROC": 97.96,
+    "I-AP": 99.11,
+    "I-F1max": 95.83,
+    "P-AUROC": 99.04,
+    "P-AP": 68.78,
+    "P-F1max": 68.55,
+    "PRO": 90.53
+   },
+   "fryum": {
+    "I-AUROC": 98.8,
+    "I-AP": 99.44,
+    "I-F1max": 96.08,
+    "P-AUROC": 96.05,
+    "P-AP": 43.76,
+    "P-F1max": 48.23,
+    "PRO": 94.46
+   },
+   "macaroni1": {
+    "I-AUROC": 95.19,
+    "I-AP": 94.07,
+    "I-F1max": 91.18,
+    "P-AUROC": 99.61,
+    "P-AP": 16.76,
+    "P-F1max": 27.54,
+    "PRO": 96.36
+   },
+   "macaroni2": {
+    "I-AUROC": 83.91,
+    "I-AP": 76.36,
+    "I-F1max": 80.52,
+    "P-AUROC": 99.53,
+    "P-AP": 10.34,
+    "P-F1max": 19.95,
+    "PRO": 96.03
+   },
+   "pcb1": {
+    "I-AUROC": 95.17,
+    "I-AP": 94.98,
+    "I-F1max": 91.09,
+    "P-AUROC": 99.26,
+    "P-AP": 82.47,
+    "P-F1max": 78.51,
+    "PRO": 93.64
+   },
+   "pcb2": {
+    "I-AUROC": 95.65,
+    "I-AP": 95.43,
+    "I-F1max": 90.05,
+    "P-AUROC": 96.87,
+    "P-AP": 40.22,
+    "P-F1max": 52.28,
+    "PRO": 90.39
+   },
+   "pcb3": {
+    "I-AUROC": 95.66,
+    "I-AP": 96.57,
+    "I-F1max": 90.82,
+    "P-AUROC": 95.51,
+    "P-AP": 45.45,
+    "P-F1max": 54.34,
+    "PRO": 91.45
+   },
+   "pcb4": {
+    "I-AUROC": 99.59,
+    "I-AP": 99.59,
+    "I-F1max": 97.09,
+    "P-AUROC": 97.9,
+    "P-AP": 43.15,
+    "P-F1max": 48.86,
+    "PRO": 93.34
+   },
+   "pipe_fryum": {
+    "I-AUROC": 98.84,
+    "I-AP": 99.44,
+    "I-F1max": 96.04,
+    "P-AUROC": 98.79,
+    "P-AP": 48.26,
+    "P-F1max": 58.93,
+    "PRO": 97.56
+   },
+   "Mean": {
+    "I-AUROC": 96.35,
+    "I-AP": 95.96,
+    "I-F1max": 92.95,
+    "P-AUROC": 97.79,
+    "P-AP": 44.2,
+    "P-F1max": 50.68,
+    "PRO": 94.51
+   }
+  }
+ }
+}
