@@ -17,21 +17,32 @@ The table is in the README and in [tables/summary.csv](tables/summary.csv).
 ## Gaps
 The image-level values match, so different weights or data are an unlikely cause. The differences are limited to metrics that use the ground-truth masks. The authors' README says that their mask handling was corrected after the paper and that pixel AP and F1-max of the current code "may be slightly lower" than in the paper ([issue](https://github.com/guojiajeremy/Dinomaly/issues/14) about counting every resized mask pixel > 0 as anomalous instead of > 0.5).
 
-**Tested.** `INP_OLD_GT=1` (see `run_inpformer.py`) scores the same model outputs with the old rule. In the three settings finished so far it gives the paper's pixel AP and F1-max to within 0.05 points (logs in `results/old_gt/logs/`; the other three are running):
+**Tested.** `INP_OLD_GT=1` (see `run_inpformer.py`) repeats all six evaluations with the old rule and nothing else changed. It gives the paper's pixel AP and F1-max to within 0.04 points in every setting (logs in `results/old_gt/logs/`, commands in `results/old_gt/commands.txt`):
 
-| Setting | Metric | Paper | Current code (main table) | Old mask rule (diagnostic) |
-|---|---|---|---|---|
-| MVTec AD, 2-shot | P-AP | 66.0 | 62.97 | 66.04 |
-| MVTec AD, 2-shot | P-F1max | 65.6 | 63.89 | 65.64 |
-| MVTec AD, 2-shot | PRO | 93.1 | 93.15 | 93.35 |
-| MVTec AD, 4-shot | P-AP | 65.9 | 62.85 | 65.87 |
-| MVTec AD, 4-shot | P-F1max | 65.6 | 63.78 | 65.61 |
-| MVTec AD, 4-shot | PRO | 92.9 | 92.90 | 93.08 |
-| VisA, 4-shot | P-AP | 49.3 | 44.20 | 49.32 |
-| VisA, 4-shot | P-F1max | 54.3 | 50.68 | 54.34 |
-| VisA, 4-shot | PRO | 93.1 | 94.51 | 93.35 |
+| Setting | Metric | Paper | Current code (main table) | Old mask rule (diagnostic) | Old rule - paper |
+|---|---|---|---|---|---|
+| MVTec AD, 1-shot | P-AP | 64.2 | 61.26 | 64.23 | +0.03 |
+| MVTec AD, 1-shot | P-F1max | 64.0 | 62.36 | 64.03 | +0.03 |
+| MVTec AD, 1-shot | PRO | 92.6 | 92.70 | 92.86 | +0.26 |
+| MVTec AD, 2-shot | P-AP | 66.0 | 62.97 | 66.04 | +0.04 |
+| MVTec AD, 2-shot | P-F1max | 65.6 | 63.89 | 65.64 | +0.04 |
+| MVTec AD, 2-shot | PRO | 93.1 | 93.15 | 93.35 | +0.25 |
+| MVTec AD, 4-shot | P-AP | 65.9 | 62.85 | 65.87 | -0.03 |
+| MVTec AD, 4-shot | P-F1max | 65.6 | 63.78 | 65.61 | +0.01 |
+| MVTec AD, 4-shot | PRO | 92.9 | 92.90 | 93.08 | +0.18 |
+| VisA, 1-shot | P-AP | 42.5 | 38.34 | 42.53 | +0.03 |
+| VisA, 1-shot | P-F1max | 47.3 | 44.38 | 47.34 | +0.04 |
+| VisA, 1-shot | PRO | 89.5 | 90.28 | 89.75 | +0.25 |
+| VisA, 2-shot | P-AP | 45.0 | 40.34 | 44.98 | -0.02 |
+| VisA, 2-shot | P-F1max | 50.4 | 47.24 | 50.42 | +0.02 |
+| VisA, 2-shot | PRO | 91.8 | 93.00 | 91.99 | +0.19 |
+| VisA, 4-shot | P-AP | 49.3 | 44.20 | 49.32 | +0.02 |
+| VisA, 4-shot | P-F1max | 54.3 | 50.68 | 54.34 | +0.04 |
+| VisA, 4-shot | PRO | 93.1 | 94.51 | 93.35 | +0.25 |
 
-So the paper's pixel AP and F1-max were computed with enlarged masks, and the current code's lower values are the corrected ones. PRO is only partly explained: the old rule brings VisA closer to the paper (+0.25 instead of +1.41) but moves MVTec AD slightly away (+0.18 to +0.25 instead of 0.00 to +0.05). The repository changed its metric code after the first commit, which may contribute; this was not tested. The diagnostic never enters the main table.
+So the paper's pixel AP and F1-max correspond to enlarged ground-truth masks, and the lower values of the current code are the corrected ones.
+
+PRO is only partly explained. On VisA the old rule removes most of the difference (+0.19 to +0.25 instead of +0.78 to +1.41), but on MVTec AD it adds a small one (+0.18 to +0.26 instead of 0.00 to +0.10). Under the old rule PRO is therefore 0.18 to 0.26 above the paper in all six settings. An offset this even suggests a small difference in how PRO is computed; the repository changed its metric code after the first commit, but whether that is the cause was not tested. The diagnostic never enters the main table.
 
 ## Deviations from the paper's setup (all listed)
 1. **NumPy 2.** The metric package `adeval` calls `np.trapz`, which NumPy 2.4 removed. `run_inpformer.py` maps it to `np.trapezoid`, the same function under its new name.
