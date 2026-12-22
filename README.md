@@ -13,13 +13,15 @@ In this reproduction only the few-shot evaluation (1, 2 and 4 shots) is re-run: 
 ```
 git clone https://github.com/hammadhaideer/INPFormer-Reproduced.git
 cd INPFormer-Reproduced
+pip install -r reproduction/requirements.txt
 ```
+The authors' own `requirements.txt` (Python 3.8 era versions) is kept unchanged; `reproduction/requirements.txt` lists the versions used here.
 
 ### Prepare pretrained checkpoints
 ```
 bash reproduction/scripts/fetch_checkpoints.sh
 ```
-fetches the authors' few-shot weights and the DINOv2-R ViT-B/14 backbone.
+fetches the authors' few-shot weights and the DINOv2-R ViT-B/14 backbone (SHA-256 in [reproduction/provenance/checkpoints.sha256](reproduction/provenance/checkpoints.sha256)).
 
 ### Prepare data
 #### MVTec AD
@@ -34,6 +36,33 @@ python reproduction/scripts/prepare_visa.py --visa /path/VisA --out data/VisA_py
 ```
 MVTEC=/path/MVTec-AD bash test.sh
 ```
+Afterwards
+```
+python reproduction/scripts/parse_logs.py
+python reproduction/scripts/make_figure.py
+```
+write `reproduction/tables/summary.csv` and `figures/results.png`.
+
+## Common evaluation interface
+`eval_protocol.py` scores any folder of query images with the frozen released INP-Former few-shot weights:
+```
+python eval_protocol.py --ref_dir <ref folder> --query_dir <query folder> --out_dir <out folder> \
+    --category <name> --shots 1 --seed 1 --device cuda:0 --img_size 448
+```
+- `--ref_dir` is accepted but **ignored**: the few-shot model is trained on its K normal images, and the released weights already contain the authors' own K images. The method cannot take other reference images without re-training.
+- `--shots` selects the released weights and can be 1, 2 or 4.
+- `--category` selects the MVTec AD or VisA weights by class name; for any other name pass `--weights mvtec` or `--weights visa`.
+- The model sees the central 392x392 crop of the 448x448 image. The border outside the crop is filled with the lowest value of the map.
+- Queries are scored independently; labels and masks are never read.
+
+Output listing:
+```
+out/
+├── scores.csv      filename,image_score   (higher = more anomalous)
+├── maps/<stem>.npy float16 anomaly map, 448x448, higher = more anomalous
+└── run_info.json   method, official repo + commit, checkpoint SHA-256, image size, shots, seed, torch/cuda versions, wall-clock time
+```
+Pixel maps: **yes**. Tests: `python tests/smoke_test.py --mvtec <MVTec AD root>` (1 category, 2 reference images, 10 queries, finite scores, anomalous > normal on average, same seed twice gives identical scores); the committed log is [logs/smoke_test.log](logs/smoke_test.log).
 
 ## Citation:
 If you found INP-Former useful, please cite the original paper (this repository only reproduces it):
