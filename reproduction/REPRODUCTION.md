@@ -15,7 +15,7 @@ The table is in the README and in [tables/summary.csv](tables/summary.csv).
 ![](../figures/results.png)
 
 ## Gaps
-The image-level values match, so the weights, the data and the image scores are the same as in the paper. The differences are limited to metrics that use the ground-truth masks. The authors' README says that their mask handling was corrected after the paper and that pixel AP and F1-max of the current code "may be slightly lower" than in the paper ([issue](https://github.com/guojiajeremy/Dinomaly/issues/14) about counting every resized mask pixel > 0 as anomalous instead of > 0.5).
+The image-level values match, so different weights or data are an unlikely cause. The differences are limited to metrics that use the ground-truth masks. The authors' README says that their mask handling was corrected after the paper and that pixel AP and F1-max of the current code "may be slightly lower" than in the paper ([issue](https://github.com/guojiajeremy/Dinomaly/issues/14) about counting every resized mask pixel > 0 as anomalous instead of > 0.5).
 
 This fits the direction of the gap, but whether it explains its **size** is **not confirmed yet**. A diagnostic run with the old rule (`INP_OLD_GT=1`, see `run_inpformer.py`) is in progress; its outcome will be added here. It is a diagnostic only: the table always shows the authors' current code.
 
