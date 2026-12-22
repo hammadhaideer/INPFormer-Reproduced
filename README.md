@@ -5,7 +5,57 @@
 ## Introduction
 INP-Former extracts a small set of intrinsic normal prototypes (INPs) from the test image itself by cross-attention between learnable tokens and DINOv2-R ViT-B/14 patch features. A decoder reconstructs the features using only these prototypes, so anomalous regions are reconstructed badly and the reconstruction error is the anomaly map. In the few-shot setting one model is trained for all classes of a dataset on K augmented normal images per class.
 
-In this reproduction only the few-shot evaluation (1, 2 and 4 shots) is re-run: the authors' released weights are evaluated, nothing is re-trained. Status: **in progress** - results are added when the runs finish; no number is shown until it comes from a run.
+In this reproduction only the few-shot evaluation (1, 2 and 4 shots) is re-run: the authors' released weights are evaluated, nothing is re-trained. Status: **reproduced, except pixel AP and F1-max**. All image-level values are within 0.05 points of the paper; pixel AP is 3 points (MVTec AD) to 5 points (VisA) lower. The authors state that they corrected their mask handling after the paper; whether that explains the whole gap is still being tested. Details: [reproduction/REPRODUCTION.md](reproduction/REPRODUCTION.md).
+
+## Results
+Few-shot anomaly detection with the authors' released weights, one evaluation per setting. Paper values: Table 3 (4-shot) and supplementary Tables S6 and S7 (1- and 2-shot). All values in %.
+
+| Dataset | Metric | Shots | Paper | Reproduced | Diff |
+|---|---|---|---|---|---|
+| MVTec AD | I-AUROC | 1 | 96.6 | 96.58 | -0.02 |
+| MVTec AD | I-AP | 1 | 98.2 | 98.16 | -0.04 |
+| MVTec AD | I-F1max | 1 | 96.4 | 96.41 | +0.01 |
+| MVTec AD | P-AUROC | 1 | 97.0 | 96.98 | -0.02 |
+| MVTec AD | P-AP | 1 | 64.2 | 61.26 | -2.94 |
+| MVTec AD | P-F1max | 1 | 64.0 | 62.36 | -1.64 |
+| MVTec AD | PRO | 1 | 92.6 | 92.70 | +0.10 |
+| MVTec AD | I-AUROC | 2 | 97.0 | 96.96 | -0.04 |
+| MVTec AD | I-AP | 2 | 98.2 | 98.23 | +0.03 |
+| MVTec AD | I-F1max | 2 | 96.7 | 96.71 | +0.01 |
+| MVTec AD | P-AUROC | 2 | 97.2 | 97.22 | +0.02 |
+| MVTec AD | P-AP | 2 | 66.0 | 62.97 | -3.03 |
+| MVTec AD | P-F1max | 2 | 65.6 | 63.89 | -1.71 |
+| MVTec AD | PRO | 2 | 93.1 | 93.15 | +0.05 |
+| MVTec AD | I-AUROC | 4 | 97.6 | 97.59 | -0.01 |
+| MVTec AD | I-AP | 4 | 98.6 | 98.64 | +0.04 |
+| MVTec AD | I-F1max | 4 | 97.0 | 96.96 | -0.04 |
+| MVTec AD | P-AUROC | 4 | 97.0 | 96.99 | -0.01 |
+| MVTec AD | P-AP | 4 | 65.9 | 62.85 | -3.05 |
+| MVTec AD | P-F1max | 4 | 65.6 | 63.78 | -1.82 |
+| MVTec AD | PRO | 4 | 92.9 | 92.90 | +0.00 |
+| VisA | I-AUROC | 1 | 91.4 | 91.41 | +0.01 |
+| VisA | I-AP | 1 | 92.2 | 92.21 | +0.01 |
+| VisA | I-F1max | 1 | 88.6 | 88.57 | -0.03 |
+| VisA | P-AUROC | 1 | 96.3 | 96.49 | +0.19 |
+| VisA | P-AP | 1 | 42.5 | 38.34 | -4.16 |
+| VisA | P-F1max | 1 | 47.3 | 44.38 | -2.92 |
+| VisA | PRO | 1 | 89.5 | 90.28 | +0.78 |
+| VisA | I-AUROC | 2 | 94.6 | 94.57 | -0.03 |
+| VisA | I-AP | 2 | 94.9 | 94.88 | -0.02 |
+| VisA | I-F1max | 2 | 90.8 | 90.79 | -0.01 |
+| VisA | P-AUROC | 2 | 97.2 | 97.26 | +0.06 |
+| VisA | P-AP | 2 | 45.0 | 40.34 | -4.66 |
+| VisA | P-F1max | 2 | 50.4 | 47.24 | -3.16 |
+| VisA | PRO | 2 | 91.8 | 93.00 | +1.20 |
+| VisA | I-AUROC | 4 | 96.4 | 96.35 | -0.05 |
+| VisA | I-AP | 4 | 96.0 | 95.96 | -0.04 |
+| VisA | I-F1max | 4 | 93.0 | 92.95 | -0.05 |
+| VisA | P-AUROC | 4 | 97.7 | 97.79 | +0.09 |
+| VisA | P-AP | 4 | 49.3 | 44.20 | -5.10 |
+| VisA | P-F1max | 4 | 54.3 | 50.68 | -3.62 |
+| VisA | PRO | 4 | 93.1 | 94.51 | +1.41 |
+
+![Paper vs reproduced](figures/results.png)
 
 ## Running INP-Former (reproduced)
 
