@@ -1,0 +1,37 @@
+[('data/VisA_pytorch/1cls/candle/train/good/0146.JPG', 0)]
+[('data/VisA_pytorch/1cls/capsules/train/good/072.JPG', 1)]
+[('data/VisA_pytorch/1cls/cashew/train/good/142.JPG', 2)]
+[('data/VisA_pytorch/1cls/chewinggum/train/good/064.JPG', 3)]
+[('data/VisA_pytorch/1cls/fryum/train/good/277.JPG', 4)]
+[('data/VisA_pytorch/1cls/macaroni1/train/good/0864.JPG', 5)]
+[('data/VisA_pytorch/1cls/macaroni2/train/good/0504.JPG', 6)]
+[('data/VisA_pytorch/1cls/pcb1/train/good/0531.JPG', 7)]
+[('data/VisA_pytorch/1cls/pcb2/train/good/0738.JPG', 8)]
+[('data/VisA_pytorch/1cls/pcb3/train/good/0424.JPG', 9)]
+[('data/VisA_pytorch/1cls/pcb4/train/good/0894.JPG', 10)]
+[('data/VisA_pytorch/1cls/pipe_fryum/train/good/118.JPG', 11)]
+
+candle: I-Auroc:0.9736, I-AP:0.9747, I-F1:0.9194, P-AUROC:0.9925, P-AP:0.3385, P-F1:0.4390, P-AUPRO:0.9642
+
+capsules: I-Auroc:0.9457, I-AP:0.9699, I-F1:0.9171, P-AUROC:0.9792, P-AP:0.4763, P-F1:0.5283, P-AUPRO:0.9439
+
+cashew: I-Auroc:0.9426, I-AP:0.9711, I-F1:0.9135, P-AUROC:0.8879, P-AP:0.4141, P-F1:0.4606, P-AUPRO:0.9395
+
+chewinggum: I-Auroc:0.9766, I-AP:0.9899, I-F1:0.9583, P-AUROC:0.9901, P-AP:0.6749, P-F1:0.6960, P-AUPRO:0.9045
+
+fryum: I-Auroc:0.9780, I-AP:0.9894, I-F1:0.9495, P-AUROC:0.9526, P-AP:0.3988, P-F1:0.4486, P-AUPRO:0.9367
+
+macaroni1: I-Auroc:0.9207, I-AP:0.9097, I-F1:0.8720, P-AUROC:0.9954, P-AP:0.1509, P-F1:0.2382, P-AUPRO:0.9537
+
+macaroni2: I-Auroc:0.6452, I-AP:0.6067, I-F1:0.6985, P-AUROC:0.9783, P-AP:0.0221, P-F1:0.0611, P-AUPRO:0.8929
+
+pcb1: I-Auroc:0.9608, I-AP:0.9578, I-F1:0.9154, P-AUROC:0.9904, P-AP:0.7208, P-F1:0.6886, P-AUPRO:0.9290
+
+pcb2: I-Auroc:0.9454, I-AP:0.9349, I-F1:0.8958, P-AUROC:0.9557, P-AP:0.3538, P-F1:0.4776, P-AUPRO:0.8555
+
+pcb3: I-Auroc:0.8950, I-AP:0.8997, I-F1:0.8374, P-AUROC:0.9419, P-AP:0.3883, P-F1:0.4538, P-AUPRO:0.8755
+
+pcb4: I-Auroc:0.8088, I-AP:0.8732, I-F1:0.8022, P-AUROC:0.9288, P-AP:0.2188, P-F1:0.2907, P-AUPRO:0.6625
+
+pipe_fryum: I-Auroc:0.9772, I-AP:0.9887, I-F1:0.9495, P-AUROC:0.9866, P-AP:0.4436, P-F1:0.5437, P-AUPRO:0.9762
+Mean: I-Auroc:0.9141, I-AP:0.9221, I-F1:0.8857, P-AUROC:0.9649, P-AP:0.3834, P-F1:0.4438, P-AUPRO:0.9028
