@@ -1,0 +1,6 @@
+INP_OLD_GT=1 python reproduction/run_inpformer.py --dataset MVTec-AD --data_path <MVTec-AD> --shot 4 --phase test
+INP_OLD_GT=1 python reproduction/run_inpformer.py --dataset VisA --data_path <VisA> --shot 4 --phase test
+INP_OLD_GT=1 python reproduction/run_inpformer.py --dataset MVTec-AD --data_path <MVTec-AD> --shot 2 --phase test
+INP_OLD_GT=1 python reproduction/run_inpformer.py --dataset VisA --data_path <VisA> --shot 2 --phase test
+INP_OLD_GT=1 python reproduction/run_inpformer.py --dataset MVTec-AD --data_path <MVTec-AD> --shot 1 --phase test
+INP_OLD_GT=1 python reproduction/run_inpformer.py --dataset VisA --data_path <VisA> --shot 1 --phase test
