@@ -17,7 +17,21 @@ The table is in the README and in [tables/summary.csv](tables/summary.csv).
 ## Gaps
 The image-level values match, so different weights or data are an unlikely cause. The differences are limited to metrics that use the ground-truth masks. The authors' README says that their mask handling was corrected after the paper and that pixel AP and F1-max of the current code "may be slightly lower" than in the paper ([issue](https://github.com/guojiajeremy/Dinomaly/issues/14) about counting every resized mask pixel > 0 as anomalous instead of > 0.5).
 
-This fits the direction of the gap, but whether it explains its **size** is **not confirmed yet**. A diagnostic run with the old rule (`INP_OLD_GT=1`, see `run_inpformer.py`) is in progress; its outcome will be added here. It is a diagnostic only: the table always shows the authors' current code.
+**Tested.** `INP_OLD_GT=1` (see `run_inpformer.py`) scores the same model outputs with the old rule. In the three settings finished so far it gives the paper's pixel AP and F1-max to within 0.05 points (logs in `results/old_gt/logs/`; the other three are running):
+
+| Setting | Metric | Paper | Current code (main table) | Old mask rule (diagnostic) |
+|---|---|---|---|---|
+| MVTec AD, 2-shot | P-AP | 66.0 | 62.97 | 66.04 |
+| MVTec AD, 2-shot | P-F1max | 65.6 | 63.89 | 65.64 |
+| MVTec AD, 2-shot | PRO | 93.1 | 93.15 | 93.35 |
+| MVTec AD, 4-shot | P-AP | 65.9 | 62.85 | 65.87 |
+| MVTec AD, 4-shot | P-F1max | 65.6 | 63.78 | 65.61 |
+| MVTec AD, 4-shot | PRO | 92.9 | 92.90 | 93.08 |
+| VisA, 4-shot | P-AP | 49.3 | 44.20 | 49.32 |
+| VisA, 4-shot | P-F1max | 54.3 | 50.68 | 54.34 |
+| VisA, 4-shot | PRO | 93.1 | 94.51 | 93.35 |
+
+So the paper's pixel AP and F1-max were computed with enlarged masks, and the current code's lower values are the corrected ones. PRO is only partly explained: the old rule brings VisA closer to the paper (+0.25 instead of +1.41) but moves MVTec AD slightly away (+0.18 to +0.25 instead of 0.00 to +0.05). The repository changed its metric code after the first commit, which may contribute; this was not tested. The diagnostic never enters the main table.
 
 ## Deviations from the paper's setup (all listed)
 1. **NumPy 2.** The metric package `adeval` calls `np.trapz`, which NumPy 2.4 removed. `run_inpformer.py` maps it to `np.trapezoid`, the same function under its new name.
@@ -31,7 +45,7 @@ Nothing was tuned, and no test label was used to choose a setting.
 ## What I learned
 - More shots help most where one shot is weakest: from 1 to 4 shots, image AUROC rises from 80.9 to 99.6 on VisA `pcb4`, from 64.5 to 83.9 on `macaroni2` and from 74.4 to 87.5 on MVTec AD `screw`.
 - More shots do not help everywhere: MVTec AD `transistor` falls from 94.1 (1 shot) to 90.6 (4 shots). Each setting has one released model, so this may be training variation.
-- Pixel AP is sensitive to how masks are resized and binarised, so values from different code bases should not be compared without checking that step.
+- Pixel AP is very sensitive to how masks are resized and binarised: that single line changes it by 3 points on MVTec AD and 5 points on VisA. Values from different code bases should not be compared without checking that step.
 
 ## Limitations I observed
 - **References cannot be exchanged.** The "few-shot" model is trained on its K images per class (`INP_Former_Few_Shot.py`, lines 36-60), so new reference images need a new training run. The released weights are bound to the images the authors sampled.
