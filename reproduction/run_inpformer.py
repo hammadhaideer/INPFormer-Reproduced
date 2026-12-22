@@ -4,8 +4,9 @@ adeval 1.1.0 (the authors' metric package) calls np.trapz, which NumPy 2.4 no lo
 Nothing else is changed. With the authors' pinned NumPy this launcher does nothing.
 usage: python reproduction/run_inpformer.py <arguments of INP_Former_Few_Shot.py>
 
-Diagnostic only (never used for the main table): INP_OLD_GT=1 restores the ground-truth rule the authors used before their fix of 29 March 2025
-(commits 6ff9f59 and 54eb98c): a resized mask pixel counts as anomalous when it is > 0 instead of > 0.5. The model and its scores are identical.
+Diagnostic only (never used for the main table): INP_OLD_GT=1 switches the ground-truth rule to the one left as a commented-out line in the
+authors' utils.py (`# gt = gt.bool()`): a resized mask pixel counts as anomalous when it is > 0 instead of > 0.5. Their README says the mask
+handling was corrected after the paper's numbers were produced; the public code has used 0.5 since its first commit. Model and scores are identical.
 """
 import os, runpy, sys
 import numpy as np
