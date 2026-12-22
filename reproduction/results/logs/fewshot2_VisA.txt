@@ -1,0 +1,37 @@
+[('data/VisA_pytorch/1cls/candle/train/good/0146.JPG', 0), ('data/VisA_pytorch/1cls/candle/train/good/0639.JPG', 0)]
+[('data/VisA_pytorch/1cls/capsules/train/good/072.JPG', 1), ('data/VisA_pytorch/1cls/capsules/train/good/289.JPG', 1)]
+[('data/VisA_pytorch/1cls/cashew/train/good/065.JPG', 2), ('data/VisA_pytorch/1cls/cashew/train/good/277.JPG', 2)]
+[('data/VisA_pytorch/1cls/chewinggum/train/good/430.JPG', 3), ('data/VisA_pytorch/1cls/chewinggum/train/good/250.JPG', 3)]
+[('data/VisA_pytorch/1cls/fryum/train/good/263.JPG', 4), ('data/VisA_pytorch/1cls/fryum/train/good/365.JPG', 4)]
+[('data/VisA_pytorch/1cls/macaroni1/train/good/0424.JPG', 5), ('data/VisA_pytorch/1cls/macaroni1/train/good/0895.JPG', 5)]
+[('data/VisA_pytorch/1cls/macaroni2/train/good/0234.JPG', 6), ('data/VisA_pytorch/1cls/macaroni2/train/good/0104.JPG', 6)]
+[('data/VisA_pytorch/1cls/pcb1/train/good/0548.JPG', 7), ('data/VisA_pytorch/1cls/pcb1/train/good/0035.JPG', 7)]
+[('data/VisA_pytorch/1cls/pcb2/train/good/0947.JPG', 8), ('data/VisA_pytorch/1cls/pcb2/train/good/0436.JPG', 8)]
+[('data/VisA_pytorch/1cls/pcb3/train/good/0485.JPG', 9), ('data/VisA_pytorch/1cls/pcb3/train/good/0686.JPG', 9)]
+[('data/VisA_pytorch/1cls/pcb4/train/good/0864.JPG', 10), ('data/VisA_pytorch/1cls/pcb4/train/good/0870.JPG', 10)]
+[('data/VisA_pytorch/1cls/pipe_fryum/train/good/001.JPG', 11), ('data/VisA_pytorch/1cls/pipe_fryum/train/good/394.JPG', 11)]
+
+candle: I-Auroc:0.9753, I-AP:0.9756, I-F1:0.9202, P-AUROC:0.9936, P-AP:0.3361, P-F1:0.4521, P-AUPRO:0.9687
+
+capsules: I-Auroc:0.9840, I-AP:0.9914, I-F1:0.9592, P-AUROC:0.9876, P-AP:0.5332, P-F1:0.5706, P-AUPRO:0.9669
+
+cashew: I-Auroc:0.9730, I-AP:0.9873, I-F1:0.9436, P-AUROC:0.9165, P-AP:0.4332, P-F1:0.4908, P-AUPRO:0.9558
+
+chewinggum: I-Auroc:0.9714, I-AP:0.9880, I-F1:0.9538, P-AUROC:0.9898, P-AP:0.5752, P-F1:0.6452, P-AUPRO:0.9099
+
+fryum: I-Auroc:0.9872, I-AP:0.9942, I-F1:0.9655, P-AUROC:0.9560, P-AP:0.4226, P-F1:0.4705, P-AUPRO:0.9399
+
+macaroni1: I-Auroc:0.9488, I-AP:0.9381, I-F1:0.8912, P-AUROC:0.9957, P-AP:0.1668, P-F1:0.2413, P-AUPRO:0.9655
+
+macaroni2: I-Auroc:0.7898, I-AP:0.7705, I-F1:0.7464, P-AUROC:0.9896, P-AP:0.0765, P-F1:0.1759, P-AUPRO:0.9309
+
+pcb1: I-Auroc:0.9684, I-AP:0.9606, I-F1:0.9300, P-AUROC:0.9920, P-AP:0.8079, P-F1:0.7560, P-AUPRO:0.9347
+
+pcb2: I-Auroc:0.9144, I-AP:0.9150, I-F1:0.8687, P-AUROC:0.9581, P-AP:0.3619, P-F1:0.4703, P-AUPRO:0.8711
+
+pcb3: I-Auroc:0.9122, I-AP:0.9197, I-F1:0.8599, P-AUROC:0.9489, P-AP:0.3861, P-F1:0.4779, P-AUPRO:0.8976
+
+pcb4: I-Auroc:0.9416, I-AP:0.9542, I-F1:0.8980, P-AUROC:0.9590, P-AP:0.3242, P-F1:0.3896, P-AUPRO:0.8444
+
+pipe_fryum: I-Auroc:0.9818, I-AP:0.9911, I-F1:0.9588, P-AUROC:0.9847, P-AP:0.4169, P-F1:0.5283, P-AUPRO:0.9744
+Mean: I-Auroc:0.9457, I-AP:0.9488, I-F1:0.9079, P-AUROC:0.9726, P-AP:0.4034, P-F1:0.4724, P-AUPRO:0.9300
