@@ -1,0 +1,8 @@
+# files as downloaded from the authors' links (SHA-256)
+f7ffa7a40c0efb9395df1f44be5d674e8e094caa648114d2c32e1adc60dcb06f  saved_results/INP-Former-Few-Shot-1_dataset=MVTec-AD_Encoder=dinov2reg_vit_base_14_Resize=448_Crop=392_INP_num=6/model.pth
+3dad331d75716f0a5e34f8395c9dda7001181ec7e3572198e0a66e1e773e7afa  saved_results/INP-Former-Few-Shot-2_dataset=MVTec-AD_Encoder=dinov2reg_vit_base_14_Resize=448_Crop=392_INP_num=6/model.pth
+f74693668bca625db36ac332fd4f014b6828e1086ebc6bc1d9182fd6d6b7d356  saved_results/INP-Former-Few-Shot-1_dataset=VisA_Encoder=dinov2reg_vit_base_14_Resize=448_Crop=392_INP_num=6/model.pth
+200c745529728f551e0ccfbff25934bc39d711d5dd513436a5f20c4d00b4c793  saved_results/INP-Former-Few-Shot-2_dataset=VisA_Encoder=dinov2reg_vit_base_14_Resize=448_Crop=392_INP_num=6/model.pth
+518d7a57587583251313edf81dfd44abd79ffd86c50f9bb8620af3716b862667  saved_results/INP-Former-Few-Shot-4_dataset=MVTec-AD_Encoder=dinov2reg_vit_base_14_Resize=448_Crop=392_INP_num=6/model.pth
+930e80ceccb53c66d3db1dd0a4b3af0c435c6325b7da1e61e1dec563fa19834a  saved_results/INP-Former-Few-Shot-4_dataset=VisA_Encoder=dinov2reg_vit_base_14_Resize=448_Crop=392_INP_num=6/model.pth
+73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71  backbones/weights/dinov2_vitb14_reg4_pretrain.pth
